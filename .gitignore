@@ -1,5 +1,6 @@
 vendor
 coverage.html
+.claude
 *~
 *.o
 *.a
