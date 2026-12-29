@@ -137,6 +137,13 @@ alias tx="tmux attach 2>/dev/null || tmux new -n HOME"
 
 ################################################################################
 
+# Always render tabs as 2 spaces in tmux
+if [[ -n "${TMUX:-}" ]] && [[ -t 1 ]] ; then
+  tabs -2
+fi
+
+################################################################################
+
 function ls_ext() {
   if [[ $# -eq 0 ]] ; then
     ls -lhv --color=always | sed 's/ -> / → /g'
